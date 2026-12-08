@@ -1,2 +1,2 @@
 # binary_bloom
-Exploring, Constructing snd Debbuging
+Exploring, Constructing and Debbuging
